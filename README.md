@@ -1,76 +1,71 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a>
-</h2>
+Niranjana Vinod - Personal Portfolio
 <div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
+
+View Live Site  https://niranjana-vinod-portfolio.vercel.app
+
 </div>
 
-<br/>
+This repository contains the source code for my personal portfolio website. It was built with React.js to showcase my skills, projects, and professional experience as a Computer Science student specializing in Cybersecurity and Blockchain technologies.
 
-<center>
+Key Features
+Multi-Page Layout: Clean and organized sections for my projects, skills, and resume.
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+Fully Responsive Design: Ensures an excellent user experience on all devices, from desktops to mobile phones.
 
-</center>
+Interactive Elements: Includes a live GitHub contribution calendar and animated skill icons with tooltips for a dynamic feel.
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Request Feature</a>
-</h3>
+Tech Stack
+Category
 
-## TL;DR
+Technologies
 
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [Soumyajit4419](https://github.com/soumyajit4419/Portfolio). Thanks!
+Frontend
 
-## Built With
+React.js, React-Bootstrap, CSS3, HTML5
 
-My personal portfolio <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+Languages
 
-This project was built using these technologies.
+JavaScript, Python, C++
 
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Vercel
+Databases
 
-## Features
+MySQL, Oracle
 
-**📖 Multi-Page Layout**
+Deployment
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+Vercel
 
-**📱 Fully Responsive**
+Local Development
+To get a local copy up and running, please follow the steps below. You will need Node.js and Git installed globally on your machine.
 
-## Getting Started
+Installation and Setup
+Clone the repository:
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+git clone [https://github.com/Niranjana2704/Niranjana_Vinod_portfolio.git](https://github.com/Niranjana2704/Niranjana_Vinod_portfolio.git)
 
-## 🛠 Installation and Setup Instructions
+Navigate into the project directory:
 
-1. Installation: `npm install`
+cd Niranjana_Vinod_portfolio
 
-2. In the project directory, you can run: `npm start`
+Install the necessary packages:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+npm install
 
-## Usage Instructions
+Run the app in development mode:
 
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
+npm start
 
-### Show your support
+Open http://localhost:3000 to view it in your browser.
 
-Give a ⭐ if you like this website!
+Acknowledgement
+This portfolio was adapted from the open-source template created by Soumyajit Behera.
 
-<a href="https://www.buymeacoffee.com/soumyajit4419" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" height= "60px" width= "217px" ></a>
+
+### Next Steps for Her:
+
+1.  **Replace Placeholders:** She needs to replace the placeholder link `https://HER_VERCEL_URL.vercel.app` with the actual link she gets after deploying her site.
+2.  **Push to GitHub:** After saving this new `README.md`, you can push it to her repository using these commands from inside her project folder:
+    ```bash
+    git add README.md
+    git commit -m "Create professional README file"
+    git push
