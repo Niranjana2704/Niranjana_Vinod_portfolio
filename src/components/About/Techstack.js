@@ -1,34 +1,30 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
+import { CgCPlusPlus } from "react-icons/cg";
 import {
   DiJavascript1,
   DiReact,
-  DiNodejs,
-  DiMongodb,
   DiPython,
-  DiGit,
 } from "react-icons/di";
 import {
   SiCss3,
   SiHtml5,
-  SiPostgresql,
-  SiAmazonaws,
+  SiMysql,
+  SiOracle,
 } from "react-icons/si";
 import OverlayTrigger from "react-bootstrap/OverlayTrigger";
 import Tooltip from "react-bootstrap/Tooltip";
 
 function Techstack() {
   const skills = [
-    { icon: <DiReact />, name: "React" },
-    { icon: <DiNodejs />, name: "Node.js" },
-    { icon: <DiMongodb />, name: "MongoDB" },
     { icon: <DiPython />, name: "Python" },
+    { icon: <CgCPlusPlus />, name: "C++" },
     { icon: <DiJavascript1 />, name: "JavaScript" },
-    { icon: <SiPostgresql />, name: "SQL" },
+    { icon: <DiReact />, name: "React" },
     { icon: <SiHtml5 />, name: "HTML5" },
     { icon: <SiCss3 />, name: "CSS3" },
-    { icon: <DiGit />, name: "Git" },
-    { icon: <SiAmazonaws />, name: "AWS" },
+    { icon: <SiMysql />, name: "MySQL" },
+    { icon: <SiOracle />, name: "Oracle" },
   ];
 
   return (

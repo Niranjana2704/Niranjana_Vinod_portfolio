@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.png";
+import myImg from "../../Assets/avatar.png"; 
 import Tilt from "react-parallax-tilt";
 import {
   AiFillGithub,
@@ -17,26 +17,24 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I fell in love with programming and I have a passion for building dynamic and intelligent applications. 
+              I am a passionate programmer with a strong focus on cybersecurity and decentralized technologies.
               <br />
-              <br />I am fluent in languages like
+              <br />I am proficient in languages like
               <i>
-                <b className="purple"> Python, JavaScript, and SQL. </b>
+                <b className="purple"> Python, C++, and Javascript. </b>
               </i>
               <br />
               <br />
-              My main fields of interest are building new &nbsp;
+              My primary interests are in &nbsp;
               <i>
-                <b className="purple">Web Technologies and Products, </b>
-                and also in areas related to{" "}
+                <b className="purple">Cybersecurity, Web Development, </b> and exploring innovative applications of{" "}
                 <b className="purple">
-                  AI and Machine Learning.
+                  Blockchain technology.
                 </b>
               </i>
               <br />
               <br />
-              I apply my passion for developing products
-              with <b className="purple">React</b> and modern Javascript libraries to create engaging user experiences.
+              I enjoy building secure and scalable applications using <b className="purple">React</b> and modern development practices.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
@@ -54,7 +52,7 @@ function Home2() {
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
-                  href="https://github.com/Abhinav9863" 
+                  href="https://github.com/Niranjana2704" 
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -64,7 +62,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.linkedin.com/in/abhinav-vishnu-mohan-6b6729250/" 
+                  href="https://www.linkedin.com/in/niranjana-vinod-643383250/" 
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -80,3 +78,4 @@ function Home2() {
   );
 }
 export default Home2;
+

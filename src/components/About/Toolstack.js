@@ -6,7 +6,6 @@ import {
   SiVercel,
   SiGithub,
   SiDocker,
-  SiTwilio,
 } from "react-icons/si";
 import OverlayTrigger from "react-bootstrap/OverlayTrigger";
 import Tooltip from "react-bootstrap/Tooltip";
@@ -17,7 +16,6 @@ function Toolstack() {
     { icon: <SiPostman />, name: "Postman" },
     { icon: <SiGithub />, name: "GitHub" },
     { icon: <SiDocker />, name: "Docker" },
-    { icon: <SiTwilio />, name: "Twilio" },
     { icon: <SiVercel />, name: "Vercel" },
   ];
 

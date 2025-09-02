@@ -7,9 +7,8 @@ function Type() {
       options={{
         strings: [
           "Full Stack Developer",
-          "MERN Stack Developer",
-          "AI/ML Enthusiast",
-          "Open Source Contributor",
+          "Cybersecurity Enthusiast",
+          "Blockchain Enthusiast",
         ],
         autoStart: true,
         loop: true,
@@ -20,3 +19,4 @@ function Type() {
 }
 
 export default Type;
+
